@@ -1,0 +1,4 @@
+﻿bond_id,face,coupon_rate,ytm,maturity_years,freq
+BOND001,1000,0.05,0.04,5,2
+BOND002,1000,0.06,0.055,7,2
+BOND003,1000,0.045,0.05,10,2
